@@ -26,18 +26,17 @@
 - **타일링** — 왼쪽/오른쪽/위/아래 반쪽, 4분할, 세로 3분할, 최대화(토글), 가운데, 다음/이전 모니터, 되돌리기. 단축키는 모두 바꿀 수 있습니다.
 - **자동 업데이트** — Sparkle로 새 버전을 알려주고 앱 안에서 바로 올립니다.
 
-## 라이선스 · 가격
+## 가격
 
-설치 후 **14일 무료 체험**, 이후 계속 쓰려면 라이선스가 필요합니다.
-체험이 끝나도 기록은 계속 돌기 때문에, 나중에 인증하면 돌아갈 자리가 남아 있습니다.
+**무료**입니다. 모든 기능을 기간 제한 없이 쓸 수 있고, 라이선스 키도 필요 없습니다.
+1.0.0(14일 체험판)을 쓰고 있다면 **1.0.1**로 업데이트하세요. 멈췄던 자동 복원과 타일링이 다시 동작합니다.
 
 - 제품 페이지: <https://chakchak.works/apps/jejari>
-- 구매: **준비 중** (coming soon)
 
 ## 개인정보
 
 - 수집하는 개인정보가 **없습니다**. 창 제목·위치·스냅샷은 이 맥 안에만 저장되고 서버로 보내지 않습니다.
-- 네트워크는 두 가지에만 씁니다: **라이선스 확인**과 **업데이트 확인**.
+- 네트워크는 **업데이트 확인**에만 씁니다.
 - 자세한 내용은 [PRIVACY.md](PRIVACY.md).
 
 ## 알려진 제한
@@ -85,18 +84,18 @@ and drag the app into `Applications`. Builds are signed with a Developer ID and 
   next/previous display, undo. Every shortcut is rebindable.
 - **Auto-updates** — Sparkle notifies you and updates in place.
 
-## License & pricing
+## Price
 
-**14-day free trial**, then a license is required to keep using it. Snapshotting keeps running even
-after the trial ends, so there is still somewhere to restore to once you activate.
+**Free.** Every feature works with no time limit, and there is no license key.
+If you are on 1.0.0 (the 14-day trial version), update to **1.0.1** and automatic restore and tiling
+start working again.
 
 - Product page: <https://chakchak.works/apps/jejari>
-- Buy: **coming soon**
 
 ## Privacy
 
 - **No data collection.** Window titles, positions and snapshots stay on your Mac.
-- The network is used for exactly two things: **license validation** and **update checks**.
+- The network is used for **update checks** only.
 - Details in [PRIVACY.md](PRIVACY.md).
 
 ## Known limitation
